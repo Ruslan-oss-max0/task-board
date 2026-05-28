@@ -1,0 +1,24 @@
+.column {
+  flex: 1;
+  padding: 25px 30px;
+  border-radius: 20px;
+}
+
+.todo {
+  background-color: #e2e8f0;
+}
+
+.in-progress {
+  background-color: #fffbeb;
+}
+
+.done {
+  background-color: #f0fdf4;
+}
+
+.task-counter {
+  border-radius: 50px;
+  padding: 2px 8px;
+  font-size: 0.9em;
+  font-weight: bold;
+}
