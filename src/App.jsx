@@ -3,11 +3,7 @@ import "./App.css";
 import { Column } from "./Column";
 
 function App() {
-  const [tasks, setTasks] = useState([
-    { name: "Read", status: "Todo", id: 0 },
-    { name: "Write a song", status: "In Progress", id: 1 },
-    { name: "Cook a diner", status: "Done", id: 3 },
-  ]);
+  const [tasks, setTasks] = useState([]);
 
   const [input, setInput] = useState("");
 

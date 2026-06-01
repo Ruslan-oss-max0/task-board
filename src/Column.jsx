@@ -2,6 +2,10 @@ import { TaskCard } from "./TaskCard";
 import "./Column.css";
 
 export const Column = ({ tasks, title, handleDelete, handleMove }) => {
+  if (tasks.length === 0) {
+    return null;
+  }
+
   return (
     <div
       className={

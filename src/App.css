@@ -1,3 +1,7 @@
+* {
+  box-sizing: border-box;
+}
+
 body {
   background-color: #f0f2f5;
   box-sizing: border-box;
@@ -33,7 +37,31 @@ body {
   min-width: 100px;
 }
 
+.add-btn:hover {
+  background-color: #5153d1;
+}
+
 .app-title {
   margin-top: 20px;
   text-align: center;
+}
+
+@media (max-width: 768px) {
+  .task-container {
+    flex-direction: column;
+    padding: 0 15px;
+    align-items: center;
+  }
+
+  .add-task-bar {
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    width: 100%;
+  }
+
+  .task-input {
+    min-width: 0;
+    flex: 1;
+  }
 }
